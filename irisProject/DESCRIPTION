@@ -1,0 +1,16 @@
+Package: irisTools
+Title: Small utilities to explore the iris dataset
+Version: 0.0.0.9000
+Authors@R: Khadijah Nayeem, Khadijahnay@gmail.com
+Description: A collection of simple functions to summarize, visualize,
+    and perform basic data-quality checks on R's built-in iris dataset.
+Depends: R (>= 3.6)
+Imports:
+    ggplot2,
+    stats,
+    utils
+License: CC0
+LazyData: true
+Encoding: UTF-8
+Roxygen: list(markdown = TRUE)
+RoxygenNote: 7.3.3
